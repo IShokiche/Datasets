@@ -1,0 +1,1 @@
+Fuente:https://si3.bcentral.cl/Siete/ES/Siete/Cuadro/CAP_CCNN/MN_CCNN76/CCNN2018_IMACEC_01_A?__RequestVerificationToken=vjwgJSWk8E6EaRN7nsaNxS6JR3nnBaUl71KrewxpLgoS6EoqsX9KY8HYpL5VEInpp_BumRYXHV4wm_jnKxQxF10FIcA1&cbFechaInicio=2013&cbFechaTermino=2026&cbFrecuencia=MONTHLY&cbCalculo=NONE&cbFechaBase=
