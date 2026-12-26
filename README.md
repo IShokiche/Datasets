@@ -1,2 +1,1 @@
-# Datasets
-Datasets used in Master IA
+# Proyecto redes neuronales recurrentes
